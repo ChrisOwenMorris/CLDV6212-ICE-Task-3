@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureQueueToTable", "AzureQueueToTable.csproj", "{954176CD-EAA5-25F6-5CCC-78A2941E7BFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{954176CD-EAA5-25F6-5CCC-78A2941E7BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{954176CD-EAA5-25F6-5CCC-78A2941E7BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{954176CD-EAA5-25F6-5CCC-78A2941E7BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{954176CD-EAA5-25F6-5CCC-78A2941E7BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D3EBF5D-D32B-4D99-9A90-CB0C2AE6D55C}
+	EndGlobalSection
+EndGlobal
